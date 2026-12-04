@@ -24,4 +24,4 @@ client.on("messageCreate", async (message) => {
   }
 });
 
-client.login(process.env.DISCORD_TOKEN);MTU3MjYzMzA3MDY2NDY3OTQyNA.GSE7dK.MOkPUcb-b7iZwAlKjCszzlNGUssLVX7TgVrZx4
+client.login(process.env.DISCORD_TOKEN);
